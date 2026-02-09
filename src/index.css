@@ -1,0 +1,88 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+}
+
+.app {
+  max-width: 650px;
+  margin: 60px auto;
+  background: rgba(255,255,255,0.95);
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.25);
+}
+
+h1 {
+  text-align: center;
+  color: cornflowerblue;
+  margin-bottom: 5px;
+}
+
+.subtitle {
+  text-align: center;
+  color: silver;
+  margin-bottom: 25px;
+}
+
+h3 {
+  color: cornflowerblue;
+  margin-bottom: 8px;
+}
+
+input, select {
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 14px;
+  border-radius: 10px;
+  border: 1px solid #cbd5f5;
+  font-size: 14px;
+  background: #f8fafc;
+}
+
+input:focus, select:focus {
+  outline: none;
+  border-color: #6366f1;
+}
+
+button {
+  padding: 14px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.add-btn {
+  background: linear-gradient(135deg,#6366f1,#8b5cf6);
+  color: white;
+  width: 100%;
+  margin-bottom: 20px;
+}
+
+.add-btn:hover {
+  opacity: 0.9;
+}
+
+.job-card {
+  background: #f1f5f9;
+  padding: 18px;
+  border-radius: 12px;
+  margin-top: 14px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-left: 5px solid #6366f1;
+}
+
+.delete-btn {
+  background: lightskyblue;
+  color: white;
+  padding: 8px 14px;
+  border-radius: 8px;
+}
+
+.delete-btn:hover {
+  opacity: 0.9;
+}
